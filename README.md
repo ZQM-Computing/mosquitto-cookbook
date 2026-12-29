@@ -94,7 +94,7 @@ The existing README's distinction is mandatory: `allow_anonymous true` is TEST-O
 - **Monitoring:** [Prometheus cookbook](https://github.com/ZQM-Computing/prometheus-cookbook) and [Grafana cookbook](https://github.com/ZQM-Computing/grafana-cookbook) cover separate metrics/dashboard layers.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
-## More from this series
+### More from this series
 
 - [nodered-cookbook](https://github.com/ZQM-Computing/nodered-cookbook) — Flow-based automation for geospatial and IoT triggers
 - [grafana-cookbook](https://github.com/ZQM-Computing/grafana-cookbook) — Dashboards, datasources, and alerts for geospatial stacks
