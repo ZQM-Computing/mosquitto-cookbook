@@ -62,22 +62,6 @@ mosquitto-cookbook/
 └── LICENSE
 ```
 
-## Roadmap
-
-- Run the pub/sub and listener examples against an isolated local broker, confirming listener binding and port assumptions.
-- Validate authentication behavior with disposable credentials and confirm password-file cleanup before promoting the auth pattern beyond design-stage.
-- Test the Node-RED pairing against a disposable flow endpoint; do not infer fleet readiness from static documentation.
-
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [nodered-cookbook](https://github.com/ZQM-Computing/nodered-cookbook) — Flow-based automation for geospatial and IoT triggers
-- [grafana-cookbook](https://github.com/ZQM-Computing/grafana-cookbook) — Dashboards, datasources, and alerts for geospatial stacks
-- [prometheus-cookbook](https://github.com/ZQM-Computing/prometheus-cookbook) — Metrics, scrape jobs, PromQL, and alert rules
-
 ## Validation
 
 The repository has no GitHub Actions workflow. Its local layout test checks repository paths/files only; it does not start Mosquitto, validate listener binding, publish/receive MQTT messages, verify QoS behavior, test password-file cleanup, or exercise Node-RED integration. The expected three-message round trip remains design-only until tested against Mosquitto 2.1.2 on an isolated host. Historical fleet port observations do not validate these examples.
@@ -85,6 +69,12 @@ The repository has no GitHub Actions workflow. Its local layout test checks repo
 ## Coordinate reference systems and spatial semantics
 
 The pub/sub pattern uses three synthetic sensor-reading payloads and does not establish a spatial data model. It explicitly contains no real sensor locations or real-place data. Future location-bearing MQTT messages must define coordinate source, CRS, axis order, units, timestamp/timezone, and location precision; do not infer spatial semantics from topic names.
+
+## Roadmap
+
+- Run the pub/sub and listener examples against an isolated local broker, confirming listener binding and port assumptions.
+- Validate authentication behavior with disposable credentials and confirm password-file cleanup before promoting the auth pattern beyond design-stage.
+- Test the Node-RED pairing against a disposable flow endpoint; do not infer fleet readiness from static documentation.
 
 ## Data provenance and licensing
 
@@ -104,9 +94,19 @@ The existing README's distinction is mandatory: `allow_anonymous true` is TEST-O
 - **Monitoring:** [Prometheus cookbook](https://github.com/ZQM-Computing/prometheus-cookbook) and [Grafana cookbook](https://github.com/ZQM-Computing/grafana-cookbook) cover separate metrics/dashboard layers.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
+## More from this series
+
+- [nodered-cookbook](https://github.com/ZQM-Computing/nodered-cookbook) — Flow-based automation for geospatial and IoT triggers
+- [grafana-cookbook](https://github.com/ZQM-Computing/grafana-cookbook) — Dashboards, datasources, and alerts for geospatial stacks
+- [prometheus-cookbook](https://github.com/ZQM-Computing/prometheus-cookbook) — Metrics, scrape jobs, PromQL, and alert rules
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented fleet version is Mosquitto 2.1.2; Node-1/Node-3 listener behavior and port choices are historical snapshots and should be rechecked. There is no Actions workflow. Keep authentication policy explicitly unresolved until an owner decision is recorded and tested.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
