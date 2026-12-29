@@ -15,7 +15,7 @@ A **Mosquitto cookbook** for MQTT broker setup, listeners, and pub/sub patterns.
 
 ## Repository role and status
 
-**Status:** Active, public — first pattern pass written (design-only, gate 1 target; runtime validation pending).
+**Status:** Active, public — four written design-stage patterns; runtime validation remains pending. This repository has no GitHub Actions workflow; its local layout test checks documented paths and repository files only, not Mosquitto broker behavior.
 
 **What this repository is:** Mosquitto patterns — see the table below.
 
@@ -56,8 +56,9 @@ mosquitto-cookbook/
 
 ## Roadmap
 
-- First pattern pass: the first two table rows
-- Second pass: the remaining rows, from fleet-verified setups
+- Run the pub/sub and listener examples against an isolated local broker, confirming listener binding and port assumptions.
+- Validate authentication behavior with disposable credentials and confirm password-file cleanup before promoting the auth pattern beyond design-stage.
+- Test the Node-RED pairing against a disposable flow endpoint; do not infer fleet readiness from static documentation.
 
 ## Contributing
 
