@@ -41,7 +41,7 @@ Engineers who move sensor and service messages over MQTT.
 
 All four patterns are written but remain runtime-unvalidated. Pattern 01 describes a localhost-only broker and a three-message synthetic publish/subscribe round trip, but the Mosquitto 2.1.2 `mosquitto_sub -C 3` behavior and cleanup have not been confirmed on the target runtime. Review [pattern 01](examples/01-pub-sub/README.md) before a controlled local trial. Its `allow_anonymous true` setting is TEST-ONLY and must not be treated as fleet policy; the fleet authentication decision remains open. No CI workflow or passing runtime test is configured.
 
-## Patterns
+## Examples / Patterns
 
 | # | Example | Status | What it demonstrates |
 |---|---------|--------|----------------------|
