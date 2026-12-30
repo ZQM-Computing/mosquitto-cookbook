@@ -29,6 +29,10 @@ A **Mosquitto cookbook** for MQTT broker setup, listeners, and pub/sub patterns.
 
 Engineers who move sensor and service messages over MQTT.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - Mosquitto 2.1.2
